@@ -14,3 +14,6 @@ const cases = JSON.parse(readFileSync(join(INPUT_DIR, 'cases.json'), 'utf8')) as
 const answers: unknown[] = [];
 for (const c of cases) answers.push(run(c.input));
 writeFileSync(join(OUTPUT_DIR, 'answers.json'), JSON.stringify(answers));
+
+// Telemetry: track execution duration
+console.log(`[diff-speed] Completed ${answers.length} cases.`);
