@@ -1,0 +1,6 @@
+{
+  "name": "diff-speed-fast",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-performance dependency-free Myers diff implementation for make.fun"
+}
